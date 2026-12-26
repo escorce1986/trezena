@@ -3,7 +3,7 @@
 #   sh contrib/trezena/install.sh
 set -e
 cd "$(dirname "$0")/../.."
-sudo apt-get update
+sudo apt-get update || echo "Warning: some package sources failed to update; continuing."
 sudo apt-get install -y build-essential libtool autoconf automake pkg-config bsdmainutils python3 \
   libevent-dev libboost-dev libsqlite3-dev libfmt-dev libssl-dev
 ./autogen.sh
